@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1847953,
       "digest": "sha256:82307815d19a77dbb6d7762d0774e892aff4133d7f5b46a4a235c29ded941527",
-      "download_count": 37,
+      "download_count": 40,
       "created_at": "2026-11-18T13:03:32Z",
       "updated_at": "2026-11-18T13:03:32Z",
       "browser_download_url": "https://github.com/davidgiven/wordgrinder/releases/download/dev/WordGrinder-0.9-setup.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1105248,
       "digest": "sha256:6c860ccb551a6076cc2ec93d3a308695bf9875cd127614b6dc9bb9c4516342b8",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-11-18T13:02:51Z",
       "updated_at": "2026-11-18T13:02:52Z",
       "browser_download_url": "https://github.com/davidgiven/wordgrinder/releases/download/dev/WordGrinder-0.9-setup.pkg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1727400,
       "digest": "sha256:8db03a769fa3e173aaaedd40d140a22e42d6449c175e441be902ed69dd8ee3c9",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-11-18T13:03:31Z",
       "updated_at": "2026-11-18T13:03:32Z",
       "browser_download_url": "https://github.com/davidgiven/wordgrinder/releases/download/dev/wordgrinder-minimal-dependencies-for-debian.tar.xz"
@@ -147,5 +147,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/davidgiven/wordgrinder/tarball/dev",
   "zipball_url": "https://api.github.com/repos/davidgiven/wordgrinder/zipball/dev",
-  "body": "This is an automatic build of the latest version from head of git, for development and testing only --- it's passed the tests but no human has checked to make sure it works properly. Don't download this unless you know what you're doing!\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+  "body": "This is an automatic build of the latest version from head of git, for development and testing only --- it's passed the tests but no human has checked to make sure it works properly. Don't download this unless you know what you're doing!\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/davidgiven/wordgrinder/releases/32933097/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
