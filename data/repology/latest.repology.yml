@@ -1,177 +1,92 @@
-- repo: pardus_21
-  subrepo: main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: parrot
-  subrepo: parrot/main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: raspbian_testing
-  subrepo: main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-doc
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - oldlibs
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-doc
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - oldlibs
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: raspbian_stable
-  subrepo: main
-  srcname: wordgrinder
-  binnames:
-    - wordgrinder
-    - wordgrinder-ncurses
-    - wordgrinder-x11
-    - wordgrinder-doc
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-1
-  status: newest
-  maintainers:
-    - dg@cowlark.com
-  categories:
-    - editors
-- repo: alpine_3_22
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-r2
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder-doc
-  visiblename: wordgrinder-doc
-  version: "0.8"
-  origversion: 0.8-r2
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-r2
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: homebrew
+- repo: nix_stable_25_11
   srcname: wordgrinder
   visiblename: wordgrinder
   version: "0.8"
   origversion: null
   status: newest
-  summary: Unicode-aware word processor that runs in a terminal
+  summary: Text-based word processor
+  maintainers:
+    - mail@beyermatthias.de
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder-doc
+  visiblename: wordgrinder-doc
+  version: "0.8"
+  origversion: 0.8-r3
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-r3
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder-doc
+  visiblename: wordgrinder-doc
+  version: "0.8"
+  origversion: 0.8-r3
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-r2
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder-doc
+  visiblename: wordgrinder-doc
+  version: "0.8"
+  origversion: 0.8-r2
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: wordgrinder
+  binname: wordgrinder
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-r2
+  status: newest
+  summary: Simple Unicode-aware word processor that runs on the console
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: wordgrinder
@@ -194,45 +109,6 @@
   origversion: 0.8-r3
   status: newest
   summary: Simple Unicode-aware word processor that runs on the console
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder-doc
-  visiblename: wordgrinder-doc
-  version: "0.8"
-  origversion: 0.8-r3
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console (documentation)
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: 0.8-r3
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: wordgrinder
-  binname: wordgrinder-doc
-  visiblename: wordgrinder-doc
-  version: "0.8"
-  origversion: 0.8-r3
-  status: newest
-  summary: Simple Unicode-aware word processor that runs on the console (documentation)
   maintainers:
     - fallback-mnt-alpine@repology
   licenses:
@@ -303,13 +179,6 @@
     - dg@cowlark.com
   categories:
     - editors
-- repo: homebrew
-  srcname: wordgrinder
-  visiblename: wordgrinder
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Unicode-aware word processor that runs in a terminal
 - repo: debian_12
   subrepo: bookworm/main
   srcname: wordgrinder
@@ -505,6 +374,20 @@
   status: newest
   categories:
     - app-text
+- repo: homebrew
+  srcname: wordgrinder
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: null
+  status: newest
+  summary: Unicode-aware word processor that runs in a terminal
+- repo: homebrew
+  srcname: wordgrinder
+  visiblename: wordgrinder
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Unicode-aware word processor that runs in a terminal
 - repo: macports
   srcname: editors/wordgrinder
   binname: wordgrinder
@@ -572,17 +455,6 @@
   licenses:
     - MIT
 - repo: nix_stable_25_05
-  srcname: wordgrinder
-  visiblename: wordgrinder
-  version: "0.8"
-  origversion: null
-  status: newest
-  summary: Text-based word processor
-  maintainers:
-    - mail@beyermatthias.de
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
   srcname: wordgrinder
   visiblename: wordgrinder
   version: "0.8"
@@ -670,6 +542,134 @@
     - MIT
   categories:
     - Terminal/Editors
+- repo: pardus_21
+  subrepo: main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
+- repo: parrot
+  subrepo: parrot/main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-doc
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - oldlibs
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-doc
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - oldlibs
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
+- repo: raspbian_stable
+  subrepo: main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
+- repo: raspbian_testing
+  subrepo: main
+  srcname: wordgrinder
+  binnames:
+    - wordgrinder
+    - wordgrinder-ncurses
+    - wordgrinder-x11
+    - wordgrinder-doc
+  visiblename: wordgrinder
+  version: "0.8"
+  origversion: 0.8-1
+  status: newest
+  maintainers:
+    - dg@cowlark.com
+  categories:
+    - editors
 - repo: slackbuilds
   srcname: office/wordgrinder
   visiblename: office/wordgrinder
@@ -945,12 +945,3 @@
     - abenson+void@gmail.com
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q18156989
-  visiblename: WordGrinder
-  version: "0.8"
-  origversion: null
-  status: newest
-  summary: Word processing application
-  licenses:
-    - MIT License
