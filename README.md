@@ -30,8 +30,8 @@ Overall score: **3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,290 · **Forks**: 75 · **Open issues**: 206 · **Contributors**: 12
+- **Stars**: 1,290 · **Forks**: 75 · **Open issues**: 207 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 101 · **Open PRs**: 5 · **Closed issues**: 166 · **Open issues**: 40 · **Commits**: 1346
+- **Releases**: 18 · **Merged PRs**: 101 · **Open PRs**: 5 · **Closed issues**: 166 · **Open issues**: 41 · **Commits**: 1346
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-30 | 0 | 1 | 0 | 1 | 4 | 7 |
-| 90d | 2026-09-30 | 0 | 1 | 0 | 1 | 4 | 7 |
-| last180d | 2026-07-02 | 0 | 1 | 0 | 1 | 4 | 7 |
-| 360d | 2026-01-03 | 0 | 2 | 2 | 2 | 11 | 8 |
-| last720d | 2025-01-08 | 0 | 10 | 3 | 11 | 17 | 66 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-31 | 0 | 1 | 0 | 1 | 5 | 7 |
+| 90d | 2026-10-01 | 0 | 1 | 0 | 1 | 5 | 7 |
+| last180d | 2026-07-03 | 0 | 1 | 0 | 1 | 5 | 7 |
+| 360d | 2026-01-04 | 0 | 2 | 2 | 2 | 12 | 8 |
+| last720d | 2025-01-09 | 0 | 10 | 3 | 11 | 18 | 66 |
 
 ## Release assets
 
@@ -72,22 +72,6 @@ Lowest-scoring checks:
 | [WordGrinder-0.9-setup.exe](https://github.com/davidgiven/wordgrinder/releases/download/dev/WordGrinder-0.9-setup.exe) | 1.8 MiB | `other` |
 | [WordGrinder-0.9-setup.pkg](https://github.com/davidgiven/wordgrinder/releases/download/dev/WordGrinder-0.9-setup.pkg) | 1.1 MiB | `other` |
 | [wordgrinder-minimal-dependencies-for-debian.tar.xz](https://github.com/davidgiven/wordgrinder/releases/download/dev/wordgrinder-minimal-dependencies-for-debian.tar.xz) | 1.6 MiB | `other` |
-
-## Distribution status
-
-Reported by **68** distros on [repology.org](https://repology.org/project/wordgrinder). **60** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.8` | ✅ latest |
-| Debian 13 | `0.8` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.8` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8` | ✅ latest |
-| Homebrew | `0.8` | ✅ latest |
-| Fedora rawhide | `0.8` | ✅ latest |
-| Nix unstable | `0.8` | ✅ latest |
-| Void | `0.8` | ✅ latest |
-| Alpine edge | `0.8` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +82,4 @@ Install metadata for wordgrinder lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:37Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:36:25Z._
